@@ -22,7 +22,7 @@ Window {
     property color accent: "#c87137"
     property color textPrimary: "#eef0f4"
     property color textSecondary: "#9da2b1"
-    property int backgroundRadius: 32
+    property int backgroundRadius: 20
     property bool transparentBackground: false
     property color backgroundColor: "#80000000"
 
