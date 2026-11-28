@@ -4,7 +4,6 @@ WidgetWindow {
     id: root
     width: 300
     height: 260
-    backgroundRadius: 32
     readonly property real windowScale:
         Math.max(0.01, Math.min(width / 300, height / 260))
 
