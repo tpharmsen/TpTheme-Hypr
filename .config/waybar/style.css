@@ -1,0 +1,140 @@
+/*
+ * Waybar / Hyprglass
+ * A floating dark-glass control surface with a focused center clock.
+ * The low alpha values are intentional: Hyprglass supplies the blur.
+ */
+
+@define-color surface       rgba(0, 0, 0, 0.5);
+@define-color surface-light rgba(145, 190, 255, 0.10);
+@define-color surface-hover rgba(145, 190, 255, 0.17);
+@define-color text           #e7f0ff;
+@define-color text-muted     #8fa4c2;
+@define-color accent         #8bd5ff;
+@define-color accent-strong  #b5e8ff;
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+  min-height: 0;
+  border: none;
+}
+
+window#waybar {
+  background: @surface;
+  border-radius: 20px;
+  color: @text;
+  padding: 0 10px;
+}
+
+/* Workspace rail */
+#workspaces {
+  border-radius: 8px;
+  padding: 0 14px;
+}
+
+#workspaces button {
+  color: @text-muted;
+  background: transparent;
+  border-radius: 8px;
+  margin: 4px 2px;
+  padding: 0 10px;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+#workspaces button:hover {
+  color: @accent;
+  background: @surface-hover;
+}
+
+#workspaces button.active {
+  color: #07111c;
+  background: @accent;
+}
+
+#workspaces button.urgent {
+  color: #1b0c14;
+  background: rgba(255, 0, 0, 0.5);
+}
+
+#tray {
+  margin: 0 4px;
+  padding: 0 8px;
+  min-width: 18px;
+}
+
+#tray image {
+  min-width: 18px;
+  min-height: 18px;
+}
+
+/* Centerpiece */
+#clock {
+  color: @accent-strong;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0 8px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Right-side controls */
+#custom-notification,
+#pulseaudio,
+#network,
+#bluetooth,
+#battery,
+#custom-power {
+  color: @accent;
+  margin: 0 4px;
+  padding: 0 4px;
+}
+
+#custom-notification {
+  color: @accent;
+}
+
+#custom-notification.notification,
+#custom-notification.inhibited-notification,
+#custom-notification.dnd-none,
+#custom-notification.dnd-notification,
+#custom-notification.dnd-inhibited-none,
+#custom-notification.dnd-inhibited-notification {
+  color: @accent;
+}
+
+#pulseaudio.muted,
+#network.disconnected,
+#bluetooth.disabled {
+  color: @accent;
+}
+
+#battery.warning {
+  color: @accent;
+}
+
+#battery.critical {
+  color: @accent;
+}
+
+#battery.charging {
+  color: @accent;
+}
+
+#custom-power {
+  color: @accent;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+
+/* Tooltips stay readable while the bar remains translucent. */
+tooltip {
+  background: rgba(0,0,0,0.25);
+  border-radius: 24px;
+}
+
+tooltip label {
+  color: @text;
+  padding: 4px;
+}

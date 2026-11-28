@@ -1,0 +1,55 @@
+/* ===== Thunar transparency =====
+   One semi-transparent layer (the window); everything above it is
+   fully transparent so alpha doesn't stack. Change the 0.60 below
+   to adjust overall transparency. */
+
+/* Window: the only visible background layer */
+window.thunar {
+    background-color: rgba(0, 0, 0, 0.50);
+}
+
+/* Everything painted on top: file view, side panel, toolbar, search strip, status bar */
+.thunar iconview,
+.thunar treeview,
+.thunar .view,
+.thunar .sidebar,
+.thunar .sidebar scrolledwindow,
+.thunar .sidebar viewport,
+.thunar .sidebar box,
+.thunar paned > box,
+.thunar toolbar,
+.thunar searchbar,
+.thunar searchbar > revealer > box,
+.thunar statusbar {
+    background-color: transparent;
+    background-image: none;
+}
+
+/* Search bar / location text field: faint white tint so it stays visible */
+.thunar entry {
+    background-color: rgba(255, 255, 255, 0.08);
+    background-image: none;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+.thunar entry:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Selection and hover (neutral, works with any dark theme) */
+.thunar iconview:selected,
+.thunar treeview.view:selected,
+.thunar .sidebar row:selected {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.thunar treeview.view:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Divider between side panel and file view */
+.thunar paned > separator {
+    background-color: rgba(255, 255, 255, 0.08);
+    background-image: none;
+}

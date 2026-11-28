@@ -1,0 +1,49 @@
+/* Make Firefox toolbars transparent */
+
+/* Main toolbar container */
+#navigator-toolbox {
+    background: transparant !important;
+    background-color: rgba(0,0,0,0.5) !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Tabs, navigation and bookmarks bars */
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+#toolbar-menubar {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    appearance: none !important;
+}
+
+/* Remove the background behind the browser window */
+#main-window > *|body {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Remove the URL bar background */
+#urlbar-background,
+.urlbar-background {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Remove toolbar theme backgrounds */
+:root {
+    --toolbar-bgcolor: transparent !important;
+    --toolbar-background-color: transparent !important;
+    --lwt-accent-color: transparent !important;
+}
+
+.browserContainer {
+    border-top: none !important;
+    box-shadow: none !important;
+}
