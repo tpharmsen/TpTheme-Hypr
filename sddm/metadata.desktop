@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Neutral Glass
+Description=Minimal transparent theme with a wallpaper background
+Author=tpharmsen
+Version=1.0
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=TpTheme-Hypr
+Theme-API=2.0
+QTVersion=6
+
