@@ -1,11 +1,11 @@
 /* SwayNC: neutral glass theme matching Rofi. */
 
 @define-color glass       rgba(0, 0, 0, 0.5);
-@define-color glass-soft  rgba(255, 255, 255, 0.07);
-@define-color glass-hover rgba(255, 255, 255, 0.12);
-@define-color selected    rgba(255, 255, 255, 0.15);
-@define-color edge        rgba(255, 255, 255, 0.16);
-@define-color edge-strong rgba(255, 255, 255, 0.24);
+@define-color glass-soft  rgba(255, 255, 255, 0.1);
+@define-color glass-hover rgba(255, 255, 255, 0.1);
+@define-color selected    rgba(255, 255, 255, 0.1);
+@define-color edge        rgba(255, 255, 255, 0.1);
+@define-color edge-strong rgba(255, 255, 255, 0.1);
 @define-color fg          #e2e2e2;
 @define-color fg-dim      #888888;
 @define-color accent      #d0d0d0;
@@ -31,7 +31,8 @@ blankwindow {
 .notification-row {
   outline: none;
   background: transparent;
-  margin: 4px 10px;
+  margin: 0px;
+  padding: 0px;
 }
 
 .notification-row:focus,
@@ -41,9 +42,10 @@ blankwindow {
 
 .notification {
   background: @glass;
-  border: 1px solid @edge-strong;
+  border: 0px solid @edge-strong;
   border-radius: 20px;
   padding: 0;
+  margin: 10px;
 }
 
 .notification.low {
@@ -56,13 +58,20 @@ blankwindow {
 
 .notification-content {
   background: transparent;
-  padding: 12px;
+  padding: 10px;
+}
+
+
+.notification-background{
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
 }
 
 .notification-default-action,
 .notification-action {
   background: transparent;
-  border-radius: 12px;
+  border-radius: 20px;
   padding: 4px;
 }
 
@@ -112,16 +121,17 @@ blankwindow {
 .notification-group-headers {
   color: @accent;
   font-weight: bold;
-  margin: 8px 12px 4px;
+  margin: 0px;
 }
+
 
 /* ---------- Control center ---------- */
 
 .control-center {
   background: @glass;
-  border: 1px solid @edge-strong;
-  border-radius: 32px;
-  padding: 12px;
+  border: 0px solid @edge-strong;
+  border-radius: 20px;
+  padding: 20px;
 }
 
 .control-center .notification-row {

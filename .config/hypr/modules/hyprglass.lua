@@ -37,6 +37,7 @@ if hl.plugin.hyprglass then
 	vibrancy = 0.3,
 	vibrancy_darkness = 0.5,
 	
+	xray = false,
 	-- frost = 1,
 	-- frost_blur = 10.0,
 	dark = { brightness = 1.12, contrast = 0.95, tint_color = 0x1418201f, adaptive_dim = 0.15 },
@@ -51,10 +52,14 @@ if hl.plugin.hyprglass then
 
     -- Layer surfaces: each call whitelists the namespace and configures it
     hg.layer("swaync-notification-window", {
-	mask_mode = "contour"
+	mask_mode = "contour",
+	mask_threshold = 0.3,
+	mask_feather = 0.1,
     })
     hg.layer("swaync-control-center", {
-    	mask_mode = "contour"
+    	mask_mode = "contour", 
+	mask_threshold = 0.3, 
+	mask_feather = 0.1,
     })
     hg.layer("firefox", {
     	mask_mode = "contour"

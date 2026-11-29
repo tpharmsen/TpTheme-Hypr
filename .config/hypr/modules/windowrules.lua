@@ -18,29 +18,21 @@
 -- })
 
 hl.layer_rule({
-    name = "waybar-blur",
-    match = { namespace = "waybar" },
-    blur = true,
-    blur_popups = true,
-    ignore_alpha = 0.2,
-})
-
-hl.layer_rule({
-    name = "swaync-glass",
-    match = { namespace = "^swaync" },
-    blur = true,
-    blur_popups = true,
-    animation = "slide left",
-    ignore_alpha = 0.2,
+    name = "swaync-anim",
+    match = { namespace = "swaync-control-center" },
+    animation = "slide bottom",
 })
 
 hl.layer_rule({
     name = "rofi-popup",
     match = { namespace = "rofi" },
-    animation = "slide top",
-    blur = true,
-    blur_popups = true,
-    ignore_alpha = 0.2
+    animation = "slide bottom",
+})
+
+hl.layer_rule({
+    name = "notification-anim", 
+    match = { namespace = "swaync-notification-window" },
+    animation = "slide bottom"
 })
 
 --------------------------------
@@ -84,28 +76,9 @@ hl.window_rule({
 -- })
 -- overlayLayerRule:set_enabled(false)
 
--- Hyprland-run windowrule
-hl.window_rule({
-    name  = "move-hyprland-run",
-    match = { class = "hyprland-run" },
-
-    move  = "20 monitor_h-120",
-    float = true,
-})
 hl.window_rule({
   name = "tp-theme-hypr-noborder",
   match = { class = "^(tp-theme-hypr)$" },
   border_size = 0,
 })
 
-hl.window_rule({
-    name = "firefox-transparency",
-    match = { class = "^(firefox)$" },
-    opacity = 1,
-})
-
-hl.window_rule({
-    name = "spotify-transparency",
-    match = { class = "^(Spotify)$" },
-    opacity = 0.9,
-})

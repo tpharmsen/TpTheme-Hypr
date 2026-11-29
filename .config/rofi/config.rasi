@@ -41,11 +41,14 @@ configuration {
 }
 
 window {
-    location: center;
-    anchor: center;
+    location: south;
+    anchor: south;
     width: 620px;
     background-color: transparent;
     border: 0px;
+    border: 0px;
+    padding: 0px;
+    y-offset: 10px;
 }
 
 mainbox {
