@@ -78,6 +78,16 @@ if hl.plugin.hyprglass then
 	mask_feather = 0.1,
 	-- shape = {inset = 50, radius = 20},
     })
+    hg.layer("powermenu", {
+        mask_mode = "contour",
+        mask_threshold = 0.3,
+        mask_feather = 0.1,
+    })
+    hg.layer("monitormenu", {
+        mask_mode = "contour",
+        mask_threshold = 0.3,
+        mask_feather = 0.1,
+    })
     hg.layer("tp-theme-hypr", {
    	mask_mode = "alpha",
 	mask_threshold = 0.05,

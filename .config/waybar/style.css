@@ -84,6 +84,7 @@ window#waybar {
 #network,
 #bluetooth,
 #battery,
+#custom-monitors,
 #custom-power {
   color: @accent;
   margin: 0 4px;

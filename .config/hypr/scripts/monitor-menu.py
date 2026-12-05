@@ -7,6 +7,9 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from ctypes import CDLL
+
+CDLL("libgtk4-layer-shell.so")
 
 import gi
 
@@ -196,10 +199,10 @@ def build_window(application, monitors):
     window.set_decorated(False)
     window.set_default_size(620, 100)
     Gtk4LayerShell.init_for_window(window)
-    Gtk4LayerShell.set_namespace(window, "rofi")
+    Gtk4LayerShell.set_namespace(window, "monitormenu")
     Gtk4LayerShell.set_layer(window, Gtk4LayerShell.Layer.OVERLAY)
-    Gtk4LayerShell.set_anchor(window, Gtk4LayerShell.Edge.BOTTOM, True)
-    Gtk4LayerShell.set_margin(window, Gtk4LayerShell.Edge.BOTTOM, 10)
+    Gtk4LayerShell.set_anchor(window, Gtk4LayerShell.Edge.TOP, True)
+    Gtk4LayerShell.set_margin(window, Gtk4LayerShell.Edge.TOP, 10)
     Gtk4LayerShell.set_exclusive_zone(window, 0)
     Gtk4LayerShell.set_keyboard_mode(
         window, Gtk4LayerShell.KeyboardMode.EXCLUSIVE
